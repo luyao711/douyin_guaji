@@ -1,0 +1,130 @@
+{
+  "config_version": 2,
+  "participation": {
+    "target_keywords": [],
+    "skip_keywords": [],
+    "comment_pool": [
+      "The video is amazing, liked and recommended!",
+      "Full of creativity, well-produced!",
+      "Deep and meaningful content, so talented!",
+      "Full of positive vibes, feeling great!",
+      "Smooth editing, so satisfying to watch!",
+      "Original masterpiece, worth watching!",
+      "The video and audio quality are flawless!",
+      "What a wonderful night, sharing this great video.",
+      "Keep sharing, and you'll gain more fans!",
+      "Life is more colorful because of you!",
+      "Happy and positive, thanks for sharing!",
+      "Discovering the beauty of life with heart!",
+      "I can't stop watching this!",
+      "You deserve more followers!",
+      "So talented - never stop!",
+      "Love the energy in this video!",
+      "This is so creative and well-made!"
+    ]
+  },
+  "calibration": {
+    "serial_offsets": {}
+  },
+  "risk_control": {
+    "enabled": true,
+    "ocr_timeout_seconds": 25,
+    "debug_dry_run": false,
+    "reaction_delay_sec": [
+      2,
+      8
+    ],
+    "skip_rate": 0.1,
+    "daily_join_limit": 15,
+    "count_reset_hour": 0,
+    "normal_fudai": true,
+    "super_fudai": true,
+    "tuangou_fudai": false,
+    "min_remaining_sec": {
+      "normal": 30,
+      "tuangou": 15,
+      "super": 30
+    },
+    "skip_conditions": [
+      "开通店铺会员",
+      "钻石",
+      "绑定银行卡",
+      "下单"
+    ],
+    "click_jitter_px": 12,
+    "swipe_duration_ms": [
+      300,
+      700
+    ],
+    "popup_close_delay_sec": [
+      2,
+      6
+    ],
+    "random_like_enabled": false,
+    "random_like_interval_sec": [
+      20,
+      60
+    ],
+    "switch_room_after_no_fudai_min": [
+      0.8,
+      1.2
+    ],
+    "max_room_switches_per_session": 0,
+    "night_sleep": {
+      "enabled": true,
+      "start_hour": 1,
+      "end_hour": 7
+    },
+    "session_minutes": [
+      120,
+      240
+    ],
+    "rest_minutes": [
+      30,
+      90
+    ],
+    "monitor_wait_interval_sec": [
+      10,
+      20
+    ],
+    "draw_poll_before_sec": 25,
+    "draw_poll_after_sec": 30,
+    "screen_check_interval_sec": 60,
+    "battery_check_interval_sec": 60,
+    "forbidden_buttons": [
+      "立即购买",
+      "立即提现",
+      "开心收下",
+      "领取",
+      "确认支付",
+      "绑定银行卡",
+      "开通会员"
+    ],
+    "like_tap_point": [
+      745,
+      1970
+    ],
+    "session_rest_enabled": true,
+    "max_countdown_sec": 3600,
+    "fast_register_before_draw_sec": 150,
+    "night_pending_grace_sec": 300,
+    "fail_snapshot_min_interval_sec": 60,
+    "device_retry_interval_sec": 30,
+    "fanclub_daily_coin_limit": 20,
+    "fanclub_host_cooldown_days": 7,
+    "captcha_max_swipe_attempts": 1,
+    "captcha_check_interval_sec": 8,
+    "captcha_manual_max_wait_sec": 1800,
+    "min_diamond_pool_total": 11,
+    "allow_unknown_prize": true,
+    "diamond_max_remaining_sec": 240,
+    "physical_max_remaining_sec": 900,
+    "unknown_max_remaining_sec": 300,
+    "random_skip_ignore_sec": 30,
+    "max_watch_task_minutes": 10,
+    "watch_time_buffer_sec": 45,
+    "watch_poll_interval_sec": 20,
+    "max_joins_per_room": 2,
+    "room_max_dwell_min": 15
+  }
+}

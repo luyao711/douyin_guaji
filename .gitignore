@@ -1,0 +1,27 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 内置运行时与虚拟环境（体积大，不入库）
+.venv/
+tools/
+
+# 运行期状态（含直播间昵称、中奖记录、设备校准等，不入库）
+douyin_guaji-test/draw_state.json
+douyin_guaji-test/runtime_state.json
+douyin_guaji-test/ui_state.json
+douyin_guaji-test/ui_settings.json
+douyin_guaji-test/device_profiles.json
+douyin_guaji-test/runtime.lock
+douyin_guaji-test/*.log
+
+# 运行期截图与失败现场
+douyin_guaji-test/pic/
+douyin_guaji-test/award_shots/
+douyin_guaji-test/participation_shots/
+douyin_guaji-test/_probe/
+douyin_guaji-test/replay_shots/
+
+# 系统杂项
+Thumbs.db
+.DS_Store

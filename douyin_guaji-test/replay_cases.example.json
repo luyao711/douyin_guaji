@@ -1,0 +1,43 @@
+{
+  "_说明": "复制为截图目录下的 cases.json 并按实际截图修改；file 相对截图目录。kind 支持 room_identity / in_live_room / icon_candidates / panel_parse / result / anchor_check。可用顶层 metrics 或单条 case 的 metrics 指定机型屏幕参数（如 '1080x2400@440' 或 {\"width\":1080,\"height\":2400,\"density\":440,\"nav_mode\":2}），不写则按 1080x2160 预设回放；anchor_check 的 expect 支持 status / top_delta / bottom_delta / top_found / bottom_found / top_text_contains / bottom_text_contains / calibrated。",
+  "cases": [
+    {
+      "file": "room_demo.png",
+      "kind": "room_identity",
+      "expect": {"name_contains": "示例"}
+    },
+    {
+      "file": "live_room_01.png",
+      "kind": "in_live_room",
+      "expect": {"expect": true}
+    },
+    {
+      "file": "fudai_icons_01.png",
+      "kind": "icon_candidates",
+      "expect": {"count": 2}
+    },
+    {
+      "file": "panel_super_01.png",
+      "kind": "panel_parse",
+      "expect": {"is_panel": true, "type": "super", "time_text": "08:17", "prize_contains": "包包", "btn_contains": "发表评论", "policy_action": "ok"}
+    },
+    {
+      "file": "result_no_award_01.png",
+      "kind": "result",
+      "flags": {"super_fudai": false},
+      "expect": {"result": "new_no_award"}
+    },
+    {
+      "file": "live_room_01.png",
+      "kind": "anchor_check",
+      "metrics": "1080x2160@440",
+      "expect": {"status": "ok", "bottom_found": true, "bottom_text_contains": "说点什么", "calibrated": false}
+    },
+    {
+      "file": "live_room_01.png",
+      "kind": "anchor_check",
+      "metrics": "1080x2400@440",
+      "expect": {"status": "calibrated", "calibrated": true, "bottom_delta": -240}
+    }
+  ]
+}
