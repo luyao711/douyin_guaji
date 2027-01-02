@@ -1,4 +1,4 @@
-# 抖音福袋助手（douyin_guaji）
+# 抖音福袋助手（douyin-fudai-assistant）
 
 基于 **Windows PC + ADB 真机外部控制 + 本地 PaddleOCR 视觉识别** 的抖音直播间福袋自动参与工具（测试模式）。
 
@@ -6,7 +6,7 @@
 
 ## 下载（Windows 便携包）
 
-不想自己搭环境：前往 [Releases · v1.0.0](https://github.com/luyao711/douyin_guaji/releases/tag/v1.0.0) 下载 `douyin_guaji_portable_clean.zip`（约 274.5 MB，已内置 Python 3.11、PaddleOCR 依赖与 OCR 模型、adb 工具）。解压到纯英文短路径（推荐 `D:\douyin_guaji`）后双击 `启动测试版.bat` 即可，详细步骤见 [新电脑使用说明.txt](新电脑使用说明.txt)。
+不想自己搭环境：前往 [Releases · v1.0.0](https://github.com/luyao711/douyin-fudai-assistant/releases/tag/v1.0.0) 下载 `douyin_guaji_portable_clean.zip`（约 274.5 MB，已内置 Python 3.11、PaddleOCR 依赖与 OCR 模型、adb 工具）。解压到纯英文短路径（推荐 `D:\douyin_guaji`）后双击 `启动测试版.bat` 即可，详细步骤见 [新电脑使用说明.txt](新电脑使用说明.txt)。
 
 > 只想看源码或自行搭建环境：继续往下看「快速开始」。
 
